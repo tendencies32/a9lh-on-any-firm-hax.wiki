@@ -23,3 +23,5 @@ i hope you don't mind my rambling it helps me structure this
 
 download [the latest d9wip release](https://github.com/d0k3/Decrypt9WIP/releases/tag/20170607), extract it, rename Decrypt9WIP.bin to SafeB9SInstaller.bin , or in the case of mset9 rename it to SafeB9S, and place it on the SD card root, *AFTER* the files from the guide, replacing anything it asks
 
+Follow the guide, and if all goes well, you should be in Decrypt9WIP!, unmount your SD card, place it back in your computer and get the 9.2 ctr transfer from [here](https://quantumcat1.github.io/9.2.0-ctrtransfer.html)
+
