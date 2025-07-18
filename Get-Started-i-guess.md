@@ -5,3 +5,5 @@ if i do this correctly, there should(?) be multiple pages for different firmware
 *do this at your own risk, if you brick it's not my fault*
 
 I'm heavily going to be relying on already written guides for this.. i'm not sure if i'll copy the text or link to them yet though..
+
+i hope you don't mind my rambling it helps me structure this
