@@ -52,14 +52,26 @@ follow [this guide](https://quantumcat1.github.io/installing-arm9loaderhax) , bu
 keep the files from step 4, they're needed(this is gonna be complicated..)
 Getting weird errors on 2xrsa? that's normal-ish, power off, put your sd card back in the pc,
 delete the previous soundhax file, get the 2.1 file from soundhax.com, and place on the sd card root,
+
 get the latest universal otherapp from https://github.com/TuxSH/universal-otherapp/releases, and replace the old otherapp (making sure the new one is named otherapp.bin), 
+
 get SafeB9S(Installer).bin from your sd root (renamed d9wip) and make a copy of it to your pc.
+
 Get godmode9 1.2.8 from https://github.com/d0k3/GodMode9/releases/tag/v1.2.8, name it to SafeB9SInstaller.bin, put it on the sd card root
+
 Make a folder on the root(if it doesn't exist) called gm9, make a subfolder in it called out
 
 turn on the 3ds, open sound app, put the sd card back into the 3ds while in sound, wait for it to load, go to sd card, run soundhax, and with some luck you should be in gm9
 
-Go to MEMORY VIRTUAL, click on otp.mem, then select copy to gm9/out, power off the 3ds and put the sd card in your pc,go to gm9/out, rename otp.mem to otp.bin, and move it to the a9lh folder on the sd card root
+Go to MEMORY VIRTUAL, click on otp.mem, then select copy to gm9/out, power off the 3ds and put the sd card in your pc, go to gm9/out, rename otp.mem to otp.bin, and move it to the a9lh folder on the sd card root, delete the current SafeB9SInstaller.bin, go back to safea9lhinstaller 2.0.3 and grab arm9loaderhax.bin, name it as SafeB9SInstaller.bin, and place on your sd card root.
+
+Turn on the 3ds, open sound app, put the sd card back into the 3ds while in sound, wait for it to load, go to sd card, run soundhax, and with some luck you should be in safea9lhinstaller, wait for it to load, and press select, once its done, force power off your 3ds (if you don't see anything, it may still be there, iirc it has screen issues sometimes, if you see nothing, wait a minute, press select, wait 20 seconds, and hold power off until your 3ds turns off)
+
+## step 5... profit?!?!?
+
+power on your 3ds and see what happens lol, if nothing happens, go to the luma 7.0.5 and copy arm9loaderhax.bin to your sd card root, AND delete home menu ext data, you can do this by going to here on your sd card; Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/, and Delete the corresponding folder for your region: USA: 0000008f EUR: 00000098 JPN: 00000082 KOR: 000000A9
+
+plop the sd card back in.. and you (should..) boot now? if you don't then idfk lol, add me on discord and i'll help you lol (user is shotgunw1lly69)
 
 
 
