@@ -33,33 +33,37 @@ Put the sd card back into your 3ds, and remount it in d9wip
 
 Go to SYSNand options > CTRNand transfer > [Auto Ctrtransfer], do the button thingy, and select the ctrimage file, do the button combo(if there is one), and if all goes well, it should say successful, go back to the main menu, and click start to reboot.
 
+## step 3... music time
+
 You could also do this next bit with a game exploit but i'm not gonna cover that.. yet(?)
 
 go to [here](https://quantumcat1.github.io/homebrew-launcher-(soundhax)) and follow this guide in full.
 
-## step 3... hax²
+## step 4... downgrade² time!!
 
 you should now be in the hblauncher, **READ ALL WARNINGS ON THE PAGE FIRST** follow [this guide](https://quantumcat1.github.io/safectrtransfer-(homebrew-launcher)) in whole, and now you're on 2.1!
 
-## step 4... (browser)hax³
+## step 5... black magic :3
 
 follow [this guide](https://quantumcat1.github.io/installing-arm9loaderhax) , but instead of the latest versions of luma and safea9lhinstaller. Use [luma 7.0.5](https://github.com/LumaTeam/Luma3DS/releases/tag/v7.0.5) and [safea9lhinstaller v2.0.3](https://github.com/AuroraWright/SafeA9LHInstaller/releases/tag/v2.0.3)
 
 *if this works fine, skip the next (chonky) step, if it doesn't work, continue*
 
-### step 4.5... broken hax⁴
+### step 5.5... white magic ;(
 
-keep the files from step 4, they're needed(this is gonna be complicated..)
-Getting weird errors on 2xrsa? that's normal-ish, power off, put your sd card back in the pc,
+keep the files from step 5, they're needed(this is gonna be complicated..)
+Getting weird errors on step 5? that's normal..-ish, power off, put your sd card back in the pc,
 delete the previous soundhax file, get the 2.1 file from soundhax.com, and place on the sd card root,
 
 get the latest universal otherapp from https://github.com/TuxSH/universal-otherapp/releases, and replace the old otherapp (making sure the new one is named otherapp.bin), 
 
-get SafeB9S(Installer).bin from your sd root (renamed d9wip) and make a copy of it to your pc.
+get SafeB9S(Installer).bin from your sd root (renamed d9wip) and make a copy of it to your pc, and delete it.
 
 Get godmode9 1.2.8 from https://github.com/d0k3/GodMode9/releases/tag/v1.2.8, name it to SafeB9SInstaller.bin, put it on the sd card root
 
 Make a folder on the root(if it doesn't exist) called gm9, make a subfolder in it called out
+
+### less boring stuff
 
 turn on the 3ds, open sound app, put the sd card back into the 3ds while in sound, wait for it to load, go to sd card, run soundhax, and with some luck you should be in gm9
 
@@ -67,9 +71,9 @@ Go to MEMORY VIRTUAL, click on otp.mem, then select copy to gm9/out, power off t
 
 Turn on the 3ds, open sound app, put the sd card back into the 3ds while in sound, wait for it to load, go to sd card, run soundhax, and with some luck you should be in safea9lhinstaller, wait for it to load, and press select, once its done, force power off your 3ds (if you don't see anything, it may still be there, iirc it has screen issues sometimes, if you see nothing, wait a minute, press select, wait 20 seconds, and hold power off until your 3ds turns off)
 
-## step 5... profit?!?!?
+## step 6... profit?!?!?
 
-power on your 3ds and see what happens lol, if nothing happens, go to the luma 7.0.5 and copy arm9loaderhax.bin to your sd card root, AND delete home menu ext data, you can do this by going to here on your sd card; Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/, and Delete the corresponding folder for your region: USA: 0000008f EUR: 00000098 JPN: 00000082 KOR: 000000A9
+power on your 3ds and see what happens lol, if it powers on, congrats, hold start on powerup and restore a nand backup, however if nothing happens, go to the luma 7.0.5 folder and copy arm9loaderhax.bin, to your sd card root, replacing anything if asked,  AND delete home menu ext data, you can do this by going to here on your sd card; Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/, and Delete the corresponding folder for your region: USA: 0000008f EUR: 00000098 JPN: 00000082 KOR: 000000A9
 
 plop the sd card back in.. and you (should..) boot now? if you don't then idfk lol, add me on discord and i'll help you lol (user is shotgunw1lly69)
 
