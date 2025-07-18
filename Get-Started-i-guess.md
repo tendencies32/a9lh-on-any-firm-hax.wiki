@@ -1,4 +1,4 @@
-# if i do this correctly, there should(?) be multiple pages for different firmwares.. but i'm lazy lmao
+## ### # if i do this correctly, there should(?) be multiple pages for different firmwares.. but i'm lazy lmao
 
 This is a guide on how to install a9lh on any firmware version of 3ds, without b9s
 
