@@ -39,7 +39,17 @@ go to [here](https://quantumcat1.github.io/homebrew-launcher-(soundhax)) and fol
 
 ## step 3... hax²
 
-you should now be in the hblauncher, **READ ALL WARNINGS ON THE PAGE FIRST** follow [this guide](https://quantumcat1.github.io/safectrtransfer-(homebrew-launcher)) in whole, and 
+you should now be in the hblauncher, **READ ALL WARNINGS ON THE PAGE FIRST** follow [this guide](https://quantumcat1.github.io/safectrtransfer-(homebrew-launcher)) in whole, and now you're on 2.1!
+
+## step 4... (browser)hax³
+
+follow [this guide](https://quantumcat1.github.io/installing-arm9loaderhax) , but instead of the latest versions of luma and safea9lhinstaller. Use [luma 7.0.5](https://github.com/LumaTeam/Luma3DS/releases/tag/v7.0.5) and [safea9lhinstaller v2.0.3](https://github.com/AuroraWright/SafeA9LHInstaller/releases/tag/v2.0.3)
+
+*if this works fine, skip the next (half) step, if it doesn't work, continue*
+
+### step 4.5... broken hax
+
+Getting weird errors on 2xrsa? no worries, put your sd card back
 
 
 
