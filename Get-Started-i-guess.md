@@ -7,6 +7,7 @@ if i do this correctly, there should(?) be multiple pages for different firmware
 I'm heavily going to be relying on already written guides for this.. i'm not sure if i'll copy the text or link to them yet though..
 
 i hope you don't mind my rambling it helps me structure this
+ # start of the actual thing lol
 
 11.15-11.17 o3ds, and 11.14 n3ds go here: [mset9](https://3ds.hacks.guide/installing-boot9strap-(mset9).html)
 
