@@ -21,7 +21,7 @@ i hope you don't mind my rambling it helps me structure this
 
 9.0-11.3 skip to the last part of step 2
 
-2.1 skip to
+2.1 skip to step 4
 
 download [the latest d9wip release](https://github.com/d0k3/Decrypt9WIP/releases/tag/20170607), extract it, rename Decrypt9WIP.bin to SafeB9SInstaller.bin , or in the case of mset9 rename it to SafeB9S, and place it on the SD card root, *AFTER* the files from the guide, replacing anything it asks
 
@@ -45,11 +45,22 @@ you should now be in the hblauncher, **READ ALL WARNINGS ON THE PAGE FIRST** fol
 
 follow [this guide](https://quantumcat1.github.io/installing-arm9loaderhax) , but instead of the latest versions of luma and safea9lhinstaller. Use [luma 7.0.5](https://github.com/LumaTeam/Luma3DS/releases/tag/v7.0.5) and [safea9lhinstaller v2.0.3](https://github.com/AuroraWright/SafeA9LHInstaller/releases/tag/v2.0.3)
 
-*if this works fine, skip the next (half) step, if it doesn't work, continue*
+*if this works fine, skip the next (chonky) step, if it doesn't work, continue*
 
-### step 4.5... broken hax
+### step 4.5... broken hax⁴
 
-Getting weird errors on 2xrsa? no worries, put your sd card back
+keep the files from step 4, they're needed(this is gonna be complicated..) Getting weird errors on 2xrsa? that's normal-ish, power off, put your sd card back in the pc,
+delete the previous soundhax file, get the 2.1 file from soundhax.com, and place on the sd card root,
+get the latest universal otherapp from https://github.com/TuxSH/universal-otherapp/releases, and replace the old otherapp (making sure the new one is named otherapp.bin), 
+get SafeB9S(Installer).bin from your sd root (renamed d9wip) and make a copy of it to your pc.
+Get godmode9 1.2.8 from https://github.com/d0k3/GodMode9/releases/tag/v1.2.8, name it to SafeB9SInstaller.bin, put it on the sd card root
+Make a folder on the root(if it doesn't exist) called gm9, make a subfolder in it called out
+
+turn on the 3ds, open sound app, put the sd card back into the 3ds while in sound, wait for it to load, go to sd card, run soundhax, and with some luck you should be in gm9
+
+Go to MEMORY VIRTUAL, click on otp.mem, then select copy to gm9/out, power off the 3ds and put the sd card in your pc,go to gm9/out, rename otp.mem to otp.bin, and move it to the a9lh folder on the sd card root
+
+
 
 
 
