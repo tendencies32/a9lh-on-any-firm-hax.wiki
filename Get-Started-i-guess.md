@@ -35,7 +35,7 @@ Go to SYSNand options > CTRNand transfer > [Auto Ctrtransfer], do the button thi
 
 You could also do this next bit with a game exploit but i'm not gonna cover that.. yet(?)
 
-power off your 3ds, put your sd card into your pc and go to [here](https://quantumcat1.github.io/homebrew-launcher-(soundhax)) and follow this guide in full.
+go to [here](https://quantumcat1.github.io/homebrew-launcher-(soundhax)) and follow this guide in full.
 
 ## step 3... hax²
 
