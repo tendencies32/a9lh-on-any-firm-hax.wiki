@@ -49,7 +49,8 @@ follow [this guide](https://quantumcat1.github.io/installing-arm9loaderhax) , bu
 
 ### step 4.5... broken hax⁴
 
-keep the files from step 4, they're needed(this is gonna be complicated..) Getting weird errors on 2xrsa? that's normal-ish, power off, put your sd card back in the pc,
+keep the files from step 4, they're needed(this is gonna be complicated..)
+Getting weird errors on 2xrsa? that's normal-ish, power off, put your sd card back in the pc,
 delete the previous soundhax file, get the 2.1 file from soundhax.com, and place on the sd card root,
 get the latest universal otherapp from https://github.com/TuxSH/universal-otherapp/releases, and replace the old otherapp (making sure the new one is named otherapp.bin), 
 get SafeB9S(Installer).bin from your sd root (renamed d9wip) and make a copy of it to your pc.
