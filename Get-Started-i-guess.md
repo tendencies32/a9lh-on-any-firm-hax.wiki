@@ -39,7 +39,7 @@ go to [here](https://quantumcat1.github.io/homebrew-launcher-(soundhax)) and fol
 
 ## step 3... hax²
 
-you should now be in the hblauncher, follow [this guide](https://quantumcat1.github.io/safectrtransfer-(homebrew-launcher)) in whole, and **READ ALL WARNINGS**
+you should now be in the hblauncher, **READ ALL WARNINGS ON THE PAGE FIRST** follow [this guide](https://quantumcat1.github.io/safectrtransfer-(homebrew-launcher)) in whole, and 
 
 
 
