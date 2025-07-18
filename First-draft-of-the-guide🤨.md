@@ -7,7 +7,7 @@ if i do this correctly, there should(?) be multiple pages for different firmware
 I'm heavily going to be relying on already written guides for this.. i'm not sure if i'll copy the text or link to them yet though..
 
 i hope you don't mind my rambling it helps me structure this
- ## step 1.. chaos
+ ## step 1... leech off another better written guide
 
 *don't go immediately i have stuff to tell you*
 
