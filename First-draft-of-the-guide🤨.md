@@ -27,7 +27,7 @@ download [the latest d9wip release](https://github.com/d0k3/Decrypt9WIP/releases
 
 Follow the guide, and if all goes well, you should be in Decrypt9WIP!, unmount your SD card, place it back in your computer and get the correct 9.2 ctr transfer from [here](https://quantumcat1.github.io/9.2.0-ctrtransfer.html) , and place it on the SD card root
 
-## step 2... (sound)hax time
+## step 2... downgrade time!!
 
 Put the sd card back into your 3ds, and remount it in d9wip
 
