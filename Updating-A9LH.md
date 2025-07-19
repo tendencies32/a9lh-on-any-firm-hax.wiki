@@ -1,0 +1,1 @@
+for if whatever reason you want to ACTUALLY use a9lh, update it with [TS guide](https://quantumcat1.github.io/updating-a9lh.html)
