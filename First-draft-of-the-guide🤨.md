@@ -7,6 +7,7 @@ if i do this correctly, there should(?) be multiple pages for different firmware
 I'm heavily going to be relying on already written guides for this.. i'm not sure if i'll copy the text or link to them yet though..
 
 i hope you don't mind my rambling it helps me structure this
+
  ## step 1... leech off another better written guide
 
 *don't go immediately i have stuff to tell you*
@@ -23,7 +24,7 @@ i hope you don't mind my rambling it helps me structure this
 
 2.1 skip to step 4
 
-download [the latest d9wip release](https://github.com/d0k3/Decrypt9WIP/releases/tag/20170607), extract it, rename Decrypt9WIP.bin to SafeB9SInstaller.bin , or in the case of mset9 rename it to SafeB9S, and place it on the SD card root, *AFTER* the files from the guide, replacing anything it asks
+download [the latest d9wip release](https://github.com/d0k3/Decrypt9WIP/releases/tag/20170607), extract it, rename Decrypt9WIP.bin to SafeB9SInstaller.bin , or in the case of mset9 rename it to SafeB9S.bin, and place it on the SD card root, *AFTER* the files from the guide, replacing anything it asks
 
 Follow the guide, and if all goes well, you should be in Decrypt9WIP!, unmount your SD card, place it back in your computer and get the correct 9.2 ctr transfer from [here](https://quantumcat1.github.io/9.2.0-ctrtransfer.html) , and place it on the SD card root
 
@@ -53,7 +54,7 @@ follow [this guide](https://quantumcat1.github.io/installing-arm9loaderhax) , bu
 
 keep the files from step 5, they're needed(this is gonna be complicated..)
 Getting weird errors on step 5? that's normal..-ish, power off, put your sd card back in the pc,
-delete the previous soundhax file, get the 2.1 file from soundhax.com, and place on the sd card root,
+delete the previous soundhax file, get the 2.1 file from [soundhax.com](http://soundhax.com/) , and place on the sd card root,
 
 get the latest universal otherapp from https://github.com/TuxSH/universal-otherapp/releases, and replace the old otherapp (making sure the new one is named otherapp.bin), 
 
