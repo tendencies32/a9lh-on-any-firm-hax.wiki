@@ -46,7 +46,7 @@ you should now be in the hblauncher, **READ ALL WARNINGS ON THE PAGE FIRST** fol
 
 ## step 5... black magic :3
 
-follow [this guide](https://quantumcat1.github.io/installing-arm9loaderhax) , but instead of the latest versions of luma and safea9lhinstaller. Use [luma 7.0.5](https://github.com/LumaTeam/Luma3DS/releases/tag/v7.0.5) and [safea9lhinstaller v2.0.3](https://github.com/AuroraWright/SafeA9LHInstaller/releases/tag/v2.0.3)
+follow [this guide](https://quantumcat1.github.io/installing-arm9loaderhax) until section 2 , and instead of the latest versions of luma and safea9lhinstaller. Use [luma 7.0.5](https://github.com/LumaTeam/Luma3DS/releases/tag/v7.0.5) and [safea9lhinstaller v2.0.3](https://github.com/AuroraWright/SafeA9LHInstaller/releases/tag/v2.0.3) , once at section 2 step 3, come back and use http://dukesrg.github.io/2xrsa.html?arm11.bin instead of the provided link.
 
 *if this works fine, skip the next (chonky) step, if it doesn't work, continue*
 
